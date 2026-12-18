@@ -4,7 +4,7 @@ All notable changes, grouped by topic. New entries go into the "Unreleased" sect
 
 Sections per version: Features, Security, Bugs, Removed, Maintenance (omit empty sections).
 
-## Unreleased
+## 2026-12-18
 
 ### Maintenance
 - PHP 8.3 is required (before: 8.2); CI tests PHP 8.3, 8.4 and 8.5
