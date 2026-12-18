@@ -10,7 +10,7 @@ This application generates personalized ePubs. As ePubs are just compressed fold
 
 ## Requirements
 
-* php >= 8.2 (tested with 8.2 to 8.4)
+* php >= 8.3 (tested with 8.3 to 8.5)
 * Unix environment with an AMP stack (should work on windows to, but thats not tested nor supported)
 * Shell to run composer
 
